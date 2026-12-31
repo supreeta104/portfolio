@@ -1,0 +1,1027 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Supreeta Mathad — Java Full Stack Developer &amp; Software Developer portfolio. BE CSE graduate passionate about Java development, problem-solving, and practical web applications." />
+  <meta name="keywords" content="Supreeta Mathad, Java Full Stack Developer, Software Developer, Spring Boot, Hibernate, Bengaluru, Portfolio" />
+  <meta name="author" content="Supreeta Mathad" />
+  <title>Supreeta Mathad | Java Full Stack Developer</title>
+
+  <!-- Modern Typography (with crisp system fallbacks for offline use) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Scroll progress indicator -->
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <!-- ================= NAVBAR ================= -->
+  <header class="navbar-wrapper" id="navbar">
+    <nav class="navbar container" aria-label="Primary Navigation">
+      <a href="#home" class="nav-brand" aria-label="Supreeta Mathad Home">
+        <span class="bracket">&lt;</span>Supreeta<span class="bracket">/&gt;</span>
+      </a>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home" class="nav-link active">Home</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#experience" class="nav-link">Experience</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#education" class="nav-link">Education</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+
+      <button class="nav-toggle" id="navToggle" type="button" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="navLinks">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </nav>
+  </header>
+
+  <main>
+    <!-- ================= HERO SECTION ================= -->
+    <section class="hero section-band band-secondary" id="home">
+      <div class="hero-ambient hero-ambient-1" aria-hidden="true"></div>
+      <div class="hero-ambient hero-ambient-2" aria-hidden="true"></div>
+      <div class="hero-grid-overlay" aria-hidden="true"></div>
+
+      <div class="container hero-container">
+        <!-- Left Column: Intro & CTAs -->
+        <div class="hero-content reveal">
+          <div class="status-badge">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span>Bengaluru, Karnataka &bull; Open to Opportunities</span>
+          </div>
+
+          <h1 class="hero-title">
+            Hi, I&rsquo;m <span class="gradient-text">Supreeta Mathad</span>
+          </h1>
+
+          <h2 class="hero-role">Java Full Stack Developer</h2>
+
+          <p class="hero-typing-line" aria-live="polite">
+            <span class="typing-prefix">&gt;_</span>
+            <span class="typing-text" id="typingText">Java Developer</span>
+            <span class="typing-cursor" aria-hidden="true">|</span>
+          </p>
+
+          <p class="hero-description">
+            Computer Science Engineering graduate passionate about Java development, problem-solving and building practical web applications.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-primary">
+              <span>View My Projects</span>
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M5 12h14"></path>
+                <path d="m12 5 7 7-7 7"></path>
+              </svg>
+            </a>
+            <!-- To link your PDF file directly, save it as assets/Supreeta_Mathad_Resume.pdf -->
+            <button type="button" class="btn btn-outline" id="openResumeBtn" data-resume-pdf="assets/Supreeta_Mathad_Resume.pdf">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                <polyline points="7 10 12 15 17 10"></polyline>
+                <line x1="12" y1="15" x2="12" y2="3"></line>
+              </svg>
+              <span>Download Resume</span>
+            </button>
+          </div>
+
+          <div class="hero-socials" aria-label="Social links">
+            <a href="https://github.com/supreeta104" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="GitHub Profile" title="GitHub">
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true">
+                <path d="M12 .5C5.65.5.5 5.65.5 12c0 5.09 3.29 9.4 7.86 10.92.58.1.79-.25.79-.56 0-.28-.01-1.02-.02-2-3.2.7-3.88-1.54-3.88-1.54-.52-1.33-1.28-1.68-1.28-1.68-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.03 1.76 2.69 1.25 3.35.96.1-.74.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.29 1.18-3.09-.12-.29-.51-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.16-1.18 3.16-1.18.63 1.59.24 2.76.12 3.05.74.8 1.18 1.83 1.18 3.09 0 4.42-2.69 5.39-5.25 5.68.41.36.78 1.06.78 2.13 0 1.54-.01 2.78-.01 3.16 0 .31.21.67.8.56A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z" />
+              </svg>
+            </a>
+            <a href="https://www.linkedin.com/in/supreeta-mathad-9939a730b/" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="LinkedIn Profile" title="LinkedIn">
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true">
+                <path d="M19 3A2 2 0 0 1 21 5v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z" />
+              </svg>
+            </a>
+            <a href="mailto:supreeta04mathad@gmail.com" class="social-icon" aria-label="Send Email" title="supreeta04mathad@gmail.com">
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="2" y="4" width="20" height="16" rx="2"></rect>
+                <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- Right Column: Glowing Circular Portrait Frame -->
+        <div class="hero-visual reveal reveal-delay-1">
+          <div class="portrait-wrapper">
+            <div class="portrait-glow" aria-hidden="true"></div>
+            <div class="portrait-ring" aria-hidden="true"></div>
+            <div class="portrait-frame">
+              <img
+                src="assets/profile.jpg"
+                alt="Supreeta Mathad — Java Full Stack Developer"
+                class="portrait-img"
+                width="320"
+                height="320"
+              />
+            </div>
+
+            <!-- Subtle floating info chips -->
+            <div class="floating-chip chip-top" aria-hidden="true">
+              <span class="chip-dot"></span>
+              <span>Java Full Stack</span>
+            </div>
+            <div class="floating-chip chip-bottom" aria-hidden="true">
+              <span class="chip-value">8.3</span>
+              <span class="chip-label">CGPA &bull; BE CSE</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <a href="#about" class="scroll-indicator" aria-label="Scroll to About section">
+        <span class="scroll-mouse">
+          <span class="scroll-wheel"></span>
+        </span>
+      </a>
+    </section>
+
+    <!-- ================= ABOUT ME ================= -->
+    <section class="section-band band-primary about-section" id="about">
+      <div class="about-orb orb-left" aria-hidden="true"></div>
+      <div class="about-orb orb-right" aria-hidden="true"></div>
+
+      <div class="container">
+        <div class="glass-card about-card reveal">
+          <div class="section-heading centered">
+            <h2>About <span class="gradient-text">Me</span></h2>
+            <div class="heading-underline full"></div>
+          </div>
+
+          <div class="about-body">
+            <p>
+              I am a <strong>Computer Science Engineering graduate</strong> with a strong foundation in <strong>Java Full Stack Development</strong>. I have hands-on knowledge of <strong>Core Java, JDBC, Servlets, JSP, Spring Boot, Hibernate, SQL, HTML, CSS and JavaScript</strong>.
+            </p>
+            <p>
+              I enjoy building practical applications, solving technical problems and learning new technologies. I also value teamwork, communication and adaptability. I am looking for an opportunity to begin my career as a <strong>Software Developer</strong>, contribute to real-world projects and continuously improve my skills.
+            </p>
+          </div>
+
+          <div class="about-highlights">
+            <div class="highlight-item">
+              <span class="highlight-number gradient-text" data-count="8.3" data-decimals="1">8.3</span>
+              <span class="highlight-label">BE CSE CGPA</span>
+            </div>
+            <div class="highlight-item">
+              <span class="highlight-number gradient-text" data-count="3" data-decimals="0">3</span>
+              <span class="highlight-label">Full Stack Projects</span>
+            </div>
+            <div class="highlight-item">
+              <span class="highlight-number gradient-text" data-count="6" data-decimals="0">6</span>
+              <span class="highlight-label">Certifications</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= TECHNICAL SKILLS ================= -->
+    <section class="section-band band-secondary skills-section" id="skills">
+      <div class="container">
+        <div class="section-heading centered reveal">
+          <h2>Technical <span class="gradient-text">Skills</span></h2>
+          <p class="section-subtitle">Core languages, frameworks, web technologies, and tools I work with</p>
+          <div class="heading-underline"></div>
+        </div>
+
+        <!-- Category Filter Tabs -->
+        <div class="skill-filters reveal" role="tablist" aria-label="Filter skills by category">
+          <button type="button" class="filter-btn active" data-filter="all" role="tab" aria-selected="true">All</button>
+          <button type="button" class="filter-btn" data-filter="programming" role="tab" aria-selected="false">Programming</button>
+          <button type="button" class="filter-btn" data-filter="backend" role="tab" aria-selected="false">Backend</button>
+          <button type="button" class="filter-btn" data-filter="frontend" role="tab" aria-selected="false">Frontend</button>
+          <button type="button" class="filter-btn" data-filter="database" role="tab" aria-selected="false">Database &amp; Tools</button>
+        </div>
+
+        <div class="skills-categories">
+          <!-- Programming -->
+          <div class="skill-panel glass-card reveal" data-category="programming">
+            <div class="skill-panel-header">
+              <div class="panel-icon">
+                <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <polyline points="16 18 22 12 16 6"></polyline>
+                  <polyline points="8 6 2 12 8 18"></polyline>
+                </svg>
+              </div>
+              <div>
+                <h3>Programming</h3>
+                <p>Core languages &amp; foundations</p>
+              </div>
+            </div>
+            <div class="skill-grid">
+              <div class="skill-card">
+                <span class="skill-badge-icon" aria-hidden="true">Jv</span>
+                <span class="skill-name">Java</span>
+              </div>
+              <div class="skill-card">
+                <span class="skill-badge-icon" aria-hidden="true">Py</span>
+                <span class="skill-name">Python (Basics)</span>
+              </div>
+              <div class="skill-card">
+                <span class="skill-badge-icon" aria-hidden="true">{ }</span>
+                <span class="skill-name">OOP</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Backend -->
+          <div class="skill-panel glass-card reveal reveal-delay-1" data-category="backend">
+            <div class="skill-panel-header">
+              <div class="panel-icon">
+                <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect x="2" y="2" width="20" height="8" rx="2" ry="2"></rect>
+                  <rect x="2" y="14" width="20" height="8" rx="2" ry="2"></rect>
+                  <line x1="6" y1="6" x2="6.01" y2="6"></line>
+                  <line x1="6" y1="18" x2="6.01" y2="18"></line>
+                </svg>
+              </div>
+              <div>
+                <h3>Backend</h3>
+                <p>Server-side Java &amp; frameworks</p>
+              </div>
+            </div>
+            <div class="skill-grid">
+              <div class="skill-card">
+                <span class="skill-badge-icon" aria-hidden="true">CJ</span>
+                <span class="skill-name">Core Java</span>
+              </div>
+              <div class="skill-card">
+                <span class="skill-badge-icon" aria-hidden="true">DB</span>
+                <span class="skill-name">JDBC</span>
+              </div>
+              <div class="skill-card">
+                <span class="skill-badge-icon" aria-hidden="true">Sv</span>
+                <span class="skill-name">Servlets</span>
+              </div>
+              <div class="skill-card">
+                <span class="skill-badge-icon" aria-hidden="true">JS</span>
+                <span class="skill-name">JSP</span>
+              </div>
+              <div class="skill-card">
+                <span class="skill-badge-icon" aria-hidden="true">SB</span>
+                <span class="skill-name">Spring Boot</span>
+              </div>
+              <div class="skill-card">
+                <span class="skill-badge-icon" aria-hidden="true">Hb</span>
+                <span class="skill-name">Hibernate</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Frontend -->
+          <div class="skill-panel glass-card reveal" data-category="frontend">
+            <div class="skill-panel-header">
+              <div class="panel-icon">
+                <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect>
+                  <line x1="3" y1="9" x2="21" y2="9"></line>
+                  <line x1="9" y1="21" x2="9" y2="9"></line>
+                </svg>
+              </div>
+              <div>
+                <h3>Frontend</h3>
+                <p>Responsive UI &amp; styling</p>
+              </div>
+            </div>
+            <div class="skill-grid">
+              <div class="skill-card">
+                <span class="skill-badge-icon" aria-hidden="true">H5</span>
+                <span class="skill-name">HTML</span>
+              </div>
+              <div class="skill-card">
+                <span class="skill-badge-icon" aria-hidden="true">C3</span>
+                <span class="skill-name">CSS</span>
+              </div>
+              <div class="skill-card">
+                <span class="skill-badge-icon" aria-hidden="true">JS</span>
+                <span class="skill-name">JavaScript</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Database and tools -->
+          <div class="skill-panel glass-card reveal reveal-delay-1" data-category="database">
+            <div class="skill-panel-header">
+              <div class="panel-icon">
+                <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <ellipse cx="12" cy="5" rx="9" ry="3"></ellipse>
+                  <path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"></path>
+                  <path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"></path>
+                </svg>
+              </div>
+              <div>
+                <h3>Database &amp; Tools</h3>
+                <p>Data management &amp; IDEs</p>
+              </div>
+            </div>
+            <div class="skill-grid">
+              <div class="skill-card">
+                <span class="skill-badge-icon" aria-hidden="true">SQ</span>
+                <span class="skill-name">SQL</span>
+              </div>
+              <div class="skill-card">
+                <span class="skill-badge-icon" aria-hidden="true">GH</span>
+                <span class="skill-name">GitHub</span>
+              </div>
+              <div class="skill-card">
+                <span class="skill-badge-icon" aria-hidden="true">Ec</span>
+                <span class="skill-name">Eclipse</span>
+              </div>
+              <div class="skill-card">
+                <span class="skill-badge-icon" aria-hidden="true">VS</span>
+                <span class="skill-name">VS Code</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= EXPERIENCE ================= -->
+    <section class="section-band band-primary experience-section" id="experience">
+      <div class="container">
+        <div class="section-heading centered reveal">
+          <h2><span class="gradient-text">Experience</span></h2>
+          <div class="heading-underline"></div>
+        </div>
+
+        <!-- Reference-inspired floating pill card -->
+        <div class="experience-pill float-slow reveal">
+          <div class="exp-left">
+            <span class="exp-tag">Internship &amp; Training</span>
+            <h3 class="exp-role">Software Developer Intern</h3>
+            <p class="exp-company">TAP Academy</p>
+            <div class="exp-meta">
+              <span class="exp-meta-item">
+                <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect>
+                  <line x1="16" y1="2" x2="16" y2="6"></line>
+                  <line x1="8" y1="2" x2="8" y2="6"></line>
+                  <line x1="3" y1="10" x2="21" y2="10"></line>
+                </svg>
+                Jan 2026 &ndash; May 2026
+              </span>
+              <span class="exp-meta-item">
+                <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                  <circle cx="12" cy="10" r="3"></circle>
+                </svg>
+                Bengaluru, Karnataka
+              </span>
+            </div>
+          </div>
+
+          <div class="exp-divider" aria-hidden="true"></div>
+
+          <div class="exp-right">
+            <p class="exp-description">
+              Completed Java Full Stack Development training with hands-on practical experience in building web applications. Worked with Java, SQL, HTML, CSS, and backend development while applying Object-Oriented Programming principles to develop application logic, frontend interfaces, and database management.
+            </p>
+            <div class="pill-tags">
+              <span class="pill-tag">Java</span>
+              <span class="pill-tag">SQL</span>
+              <span class="pill-tag">HTML</span>
+              <span class="pill-tag">CSS</span>
+              <span class="pill-tag">Backend Development</span>
+              <span class="pill-tag">OOP</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= PROJECTS ================= -->
+    <section class="section-band band-tertiary projects-section" id="projects">
+      <div class="container">
+        <div class="section-heading centered reveal">
+          <h2>Featured <span class="gradient-text">Projects</span></h2>
+          <p class="section-subtitle">Practical applications built with Java Full Stack &amp; web technologies</p>
+          <div class="heading-underline"></div>
+        </div>
+
+        <div class="projects-list">
+          <!-- Project 1 -->
+          <article class="project-card glass-card reveal">
+            <div class="project-thumb thumb-property" aria-hidden="true">
+              <svg viewBox="0 0 320 200" width="100%" height="100%" xmlns="http://www.w3.org/2000/svg">
+                <defs>
+                  <linearGradient id="p1bg" x1="0%" y1="0%" x2="100%" y2="100%">
+                    <stop offset="0%" stop-color="#1e153f" />
+                    <stop offset="100%" stop-color="#0b1024" />
+                  </linearGradient>
+                  <linearGradient id="p1acc" x1="0%" y1="0%" x2="100%" y2="100%">
+                    <stop offset="0%" stop-color="#a855f7" />
+                    <stop offset="100%" stop-color="#6366f1" />
+                  </linearGradient>
+                </defs>
+                <rect width="320" height="200" fill="url(#p1bg)" rx="12" />
+                <circle cx="275" cy="35" r="55" fill="#7c3aed" opacity="0.22" />
+                <!-- Stylized skyline buildings -->
+                <rect x="38" y="88" width="54" height="82" rx="4" fill="#2a2257" stroke="#8b5cf6" stroke-opacity="0.45" />
+                <rect x="104" y="54" width="68" height="116" rx="4" fill="url(#p1acc)" opacity="0.9" />
+                <rect x="184" y="76" width="52" height="94" rx="4" fill="#2a2257" stroke="#a855f7" stroke-opacity="0.45" />
+                <!-- Windows -->
+                <g fill="#f3e8ff" opacity="0.8">
+                  <rect x="118" y="70" width="12" height="12" rx="2" />
+                  <rect x="144" y="70" width="12" height="12" rx="2" />
+                  <rect x="118" y="92" width="12" height="12" rx="2" />
+                  <rect x="144" y="92" width="12" height="12" rx="2" />
+                  <rect x="118" y="114" width="12" height="12" rx="2" />
+                  <rect x="144" y="114" width="12" height="12" rx="2" />
+                </g>
+                <!-- Ground / Plot line -->
+                <line x1="22" y1="170" x2="298" y2="170" stroke="#c084fc" stroke-opacity="0.5" stroke-width="2" />
+                <!-- Floating dashboard card -->
+                <rect x="202" y="34" width="92" height="54" rx="8" fill="#0d132b" fill-opacity="0.92" stroke="#a855f7" stroke-opacity="0.5" />
+                <rect x="214" y="47" width="44" height="6" rx="3" fill="#c084fc" />
+                <rect x="214" y="59" width="68" height="5" rx="2.5" fill="#475569" />
+                <rect x="214" y="70" width="50" height="5" rx="2.5" fill="#6366f1" />
+                <!-- Search pill -->
+                <rect x="26" y="30" width="66" height="22" rx="11" fill="#0d132b" fill-opacity="0.9" stroke="#8b5cf6" stroke-opacity="0.5" />
+                <circle cx="39" cy="41" r="4.5" fill="none" stroke="#c084fc" stroke-width="1.5" />
+                <line x1="42.5" y1="44.5" x2="46" y2="48" stroke="#c084fc" stroke-width="1.5" stroke-linecap="round" />
+                <rect x="52" y="38.5" width="30" height="5" rx="2.5" fill="#cbd5e1" opacity="0.7" />
+              </svg>
+            </div>
+
+            <div class="project-content">
+              <div class="project-header">
+                <span class="project-index">01</span>
+                <h3 class="project-title">Smart Land and Flat Management System</h3>
+              </div>
+              <p class="project-desc">Built a property management application with Java, Jakarta EE, Servlets, JSP, and JDBC supporting Builder, Agent, and Customer workflows.</p>
+              <ul class="project-features">
+                <li>Builder, Agent and Customer dashboards.</li>
+                <li>Property searching by city, budget, type and BHK.</li>
+                <li>Booking, payment schedules and inquiry management.</li>
+              </ul>
+              <div class="tech-tags">
+                <span class="tech-tag">Java</span>
+                <span class="tech-tag">Jakarta EE</span>
+                <span class="tech-tag">Servlets</span>
+                <span class="tech-tag">JSP</span>
+                <span class="tech-tag">JDBC</span>
+              </div>
+              <div class="project-links">
+                <a href="https://github.com/supreeta104" target="_blank" rel="noopener noreferrer" class="btn-github">
+                  <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true">
+                    <path d="M12 .5C5.65.5.5 5.65.5 12c0 5.09 3.29 9.4 7.86 10.92.58.1.79-.25.79-.56 0-.28-.01-1.02-.02-2-3.2.7-3.88-1.54-3.88-1.54-.52-1.33-1.28-1.68-1.28-1.68-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.03 1.76 2.69 1.25 3.35.96.1-.74.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.29 1.18-3.09-.12-.29-.51-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.16-1.18 3.16-1.18.63 1.59.24 2.76.12 3.05.74.8 1.18 1.83 1.18 3.09 0 4.42-2.69 5.39-5.25 5.68.41.36.78 1.06.78 2.13 0 1.54-.01 2.78-.01 3.16 0 .31.21.67.8.56A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z" />
+                  </svg>
+                  <span>View on GitHub</span>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 2 -->
+          <article class="project-card glass-card reveal">
+            <div class="project-thumb thumb-placement" aria-hidden="true">
+              <svg viewBox="0 0 320 200" width="100%" height="100%" xmlns="http://www.w3.org/2000/svg">
+                <defs>
+                  <linearGradient id="p2bg" x1="0%" y1="0%" x2="100%" y2="100%">
+                    <stop offset="0%" stop-color="#1a1338" />
+                    <stop offset="100%" stop-color="#0b1026" />
+                  </linearGradient>
+                  <linearGradient id="p2acc" x1="0%" y1="0%" x2="100%" y2="0%">
+                    <stop offset="0%" stop-color="#c084fc" />
+                    <stop offset="100%" stop-color="#6366f1" />
+                  </linearGradient>
+                </defs>
+                <rect width="320" height="200" fill="url(#p2bg)" rx="12" />
+                <circle cx="65" cy="40" r="62" fill="#8b5cf6" opacity="0.2" />
+                <!-- Resume doc -->
+                <rect x="40" y="34" width="110" height="136" rx="10" fill="#101733" stroke="#a855f7" stroke-opacity="0.55" />
+                <circle cx="68" cy="60" r="11" fill="url(#p2acc)" />
+                <rect x="86" y="54" width="48" height="6" rx="3" fill="#e9d5ff" />
+                <rect x="86" y="64" width="34" height="4.5" rx="2.2" fill="#818cf8" opacity="0.8" />
+                <rect x="56" y="88" width="78" height="5" rx="2.5" fill="#475569" />
+                <rect x="56" y="102" width="66" height="5" rx="2.5" fill="#475569" />
+                <rect x="56" y="116" width="74" height="5" rx="2.5" fill="#6d28d9" />
+                <rect x="56" y="132" width="52" height="5" rx="2.5" fill="#475569" />
+                <rect x="56" y="146" width="78" height="6" rx="3" fill="url(#p2acc)" opacity="0.85" />
+                <!-- Analytics / Skill ring card -->
+                <rect x="174" y="42" width="110" height="120" rx="12" fill="#101733" stroke="#818cf8" stroke-opacity="0.45" />
+                <circle cx="229" cy="92" r="30" fill="none" stroke="#1e293b" stroke-width="8" />
+                <circle cx="229" cy="92" r="30" fill="none" stroke="url(#p2acc)" stroke-width="8" stroke-dasharray="145 190" stroke-linecap="round" transform="rotate(-90 229 92)" />
+                <text x="229" y="97" text-anchor="middle" fill="#f5f3ff" font-family="Plus Jakarta Sans, sans-serif" font-size="14" font-weight="700">AI</text>
+                <rect x="194" y="136" width="70" height="6" rx="3" fill="#a855f7" opacity="0.7" />
+                <rect x="204" y="147" width="50" height="4.5" rx="2.2" fill="#475569" />
+                <!-- Sparkle -->
+                <path d="M162 24 L165 34 L175 37 L165 40 L162 50 L159 40 L149 37 L159 34 Z" fill="#d8b4fe" />
+              </svg>
+            </div>
+
+            <div class="project-content">
+              <div class="project-header">
+                <span class="project-index">02</span>
+                <h3 class="project-title">AI-Based Placement Preparation</h3>
+              </div>
+              <p class="project-desc">Built a placement preparation platform using Python, HTML, CSS, and JavaScript to support aptitude, technical, HR, and resume preparation.</p>
+              <ul class="project-features">
+                <li>Aptitude, technical and HR preparation.</li>
+                <li>Resume analysis and skill recommendations.</li>
+                <li>Mock tests and company-based preparation.</li>
+              </ul>
+              <div class="tech-tags">
+                <span class="tech-tag">Python</span>
+                <span class="tech-tag">HTML</span>
+                <span class="tech-tag">CSS</span>
+                <span class="tech-tag">JavaScript</span>
+              </div>
+              <div class="project-links">
+                <a href="https://github.com/supreeta104" target="_blank" rel="noopener noreferrer" class="btn-github">
+                  <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true">
+                    <path d="M12 .5C5.65.5.5 5.65.5 12c0 5.09 3.29 9.4 7.86 10.92.58.1.79-.25.79-.56 0-.28-.01-1.02-.02-2-3.2.7-3.88-1.54-3.88-1.54-.52-1.33-1.28-1.68-1.28-1.68-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.03 1.76 2.69 1.25 3.35.96.1-.74.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.29 1.18-3.09-.12-.29-.51-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.16-1.18 3.16-1.18.63 1.59.24 2.76.12 3.05.74.8 1.18 1.83 1.18 3.09 0 4.42-2.69 5.39-5.25 5.68.41.36.78 1.06.78 2.13 0 1.54-.01 2.78-.01 3.16 0 .31.21.67.8.56A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z" />
+                  </svg>
+                  <span>View on GitHub</span>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 3 -->
+          <article class="project-card glass-card reveal">
+            <div class="project-thumb thumb-ticket" aria-hidden="true">
+              <svg viewBox="0 0 320 200" width="100%" height="100%" xmlns="http://www.w3.org/2000/svg">
+                <defs>
+                  <linearGradient id="p3bg" x1="0%" y1="0%" x2="100%" y2="100%">
+                    <stop offset="0%" stop-color="#191336" />
+                    <stop offset="100%" stop-color="#090e21" />
+                  </linearGradient>
+                  <linearGradient id="p3acc" x1="0%" y1="0%" x2="100%" y2="100%">
+                    <stop offset="0%" stop-color="#8b5cf6" />
+                    <stop offset="100%" stop-color="#a855f7" />
+                  </linearGradient>
+                </defs>
+                <rect width="320" height="200" fill="url(#p3bg)" rx="12" />
+                <circle cx="255" cy="160" r="65" fill="#6366f1" opacity="0.2" />
+                <!-- Ticket silhouette -->
+                <g transform="rotate(-7 160 100)">
+                  <path d="M44 58 h232 v28 a14 14 0 0 0 0 28 v28 h-232 v-28 a14 14 0 0 0 0 -28 z" fill="#111834" stroke="#a855f7" stroke-width="2" stroke-opacity="0.7" />
+                  <line x1="202" y1="66" x2="202" y2="134" stroke="#818cf8" stroke-width="2" stroke-dasharray="5 5" stroke-opacity="0.6" />
+                  <!-- Left ticket details -->
+                  <rect x="66" y="76" width="84" height="10" rx="5" fill="url(#p3acc)" />
+                  <rect x="66" y="96" width="112" height="5" rx="2.5" fill="#cbd5e1" opacity="0.65" />
+                  <rect x="66" y="108" width="90" height="5" rx="2.5" fill="#475569" />
+                  <rect x="66" y="121" width="54" height="7" rx="3.5" fill="#c084fc" opacity="0.85" />
+                  <!-- Right barcode stub -->
+                  <g fill="#ddd6fe" opacity="0.85">
+                    <rect x="220" y="78" width="3" height="44" />
+                    <rect x="226" y="78" width="6" height="44" />
+                    <rect x="235" y="78" width="2.5" height="44" />
+                    <rect x="240" y="78" width="5" height="44" />
+                    <rect x="248" y="78" width="3" height="44" />
+                    <rect x="254" y="78" width="5.5" height="44" />
+                  </g>
+                </g>
+                <!-- Verified check badge -->
+                <circle cx="268" cy="46" r="18" fill="#121833" stroke="#a855f7" stroke-width="2" />
+                <path d="M260 46 l5.5 5.5 l10.5 -11" fill="none" stroke="#c084fc" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </div>
+
+            <div class="project-content">
+              <div class="project-header">
+                <span class="project-index">03</span>
+                <h3 class="project-title">Park Ticketing System</h3>
+              </div>
+              <p class="project-desc">Built an online park ticket booking application using Java, Spring Boot, Hibernate, HTML, CSS, and JavaScript for bookings, payments, and visitor records.</p>
+              <ul class="project-features">
+                <li>Visitor booking and payment management.</li>
+                <li>Visitor management.</li>
+              </ul>
+              <div class="tech-tags">
+                <span class="tech-tag">Java</span>
+                <span class="tech-tag">Spring Boot</span>
+                <span class="tech-tag">Hibernate</span>
+                <span class="tech-tag">HTML</span>
+                <span class="tech-tag">CSS</span>
+                <span class="tech-tag">JavaScript</span>
+              </div>
+              <div class="project-links">
+                <a href="https://github.com/supreeta104" target="_blank" rel="noopener noreferrer" class="btn-github">
+                  <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true">
+                    <path d="M12 .5C5.65.5.5 5.65.5 12c0 5.09 3.29 9.4 7.86 10.92.58.1.79-.25.79-.56 0-.28-.01-1.02-.02-2-3.2.7-3.88-1.54-3.88-1.54-.52-1.33-1.28-1.68-1.28-1.68-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.03 1.76 2.69 1.25 3.35.96.1-.74.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.29 1.18-3.09-.12-.29-.51-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.16-1.18 3.16-1.18.63 1.59.24 2.76.12 3.05.74.8 1.18 1.83 1.18 3.09 0 4.42-2.69 5.39-5.25 5.68.41.36.78 1.06.78 2.13 0 1.54-.01 2.78-.01 3.16 0 .31.21.67.8.56A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z" />
+                  </svg>
+                  <span>View on GitHub</span>
+                </a>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div class="projects-footer reveal">
+          <a href="https://github.com/supreeta104" target="_blank" rel="noopener noreferrer" class="btn btn-outline">
+            <span>More Repositories on GitHub</span>
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+              <polyline points="15 3 21 3 21 9"></polyline>
+              <line x1="10" y1="14" x2="21" y2="3"></line>
+            </svg>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= EDUCATION & CERTIFICATIONS ================= -->
+    <section class="section-band band-secondary education-section" id="education">
+      <div class="container">
+        <div class="section-heading centered reveal">
+          <h2><span class="gradient-text">Education</span></h2>
+          <div class="heading-underline"></div>
+        </div>
+
+        <!-- Reference-inspired left-accent bar education card -->
+        <div class="education-list">
+          <div class="edu-card glass-card reveal">
+            <div class="edu-bar" aria-hidden="true"></div>
+            <div class="edu-body">
+              <div class="edu-top">
+                <h3>Hirasugar Institute of Technology, Nidasoshi</h3>
+                <span class="edu-year">2022 &ndash; 2026</span>
+              </div>
+              <p class="edu-degree">BE Computer Science Engineering</p>
+              <div class="edu-badges">
+                <span class="edu-score">CGPA: 8.3 / 10</span>
+              </div>
+            </div>
+            <div class="edu-icon pulse-soft" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="32" height="32" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M22 10v6M2 10l10-5 10 5-10 5z"></path>
+                <path d="M6 12v5c3 3 9 3 12 0v-5"></path>
+              </svg>
+            </div>
+          </div>
+        </div>
+
+        <!-- Certifications grid (from attached resume) -->
+        <div class="certifications-block">
+          <div class="section-heading centered reveal">
+            <h3 class="sub-section-title">Certifications &amp; <span class="gradient-text">Achievements</span></h3>
+            <div class="heading-underline small"></div>
+          </div>
+
+          <div class="cert-grid">
+            <div class="cert-card glass-card reveal">
+              <div class="cert-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="12" cy="8" r="6"></circle>
+                  <path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"></path>
+                </svg>
+              </div>
+              <div>
+                <h4>Java Full Stack Development Training Certificate</h4>
+                <p>TAP Academy</p>
+              </div>
+            </div>
+
+            <div class="cert-card glass-card reveal reveal-delay-1">
+              <div class="cert-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <ellipse cx="12" cy="5" rx="9" ry="3"></ellipse>
+                  <path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"></path>
+                  <path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"></path>
+                </svg>
+              </div>
+              <div>
+                <h4>Database Management System</h4>
+                <p>Infosys Springboard</p>
+              </div>
+            </div>
+
+            <div class="cert-card glass-card reveal">
+              <div class="cert-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="16 18 22 12 16 6"></polyline>
+                  <polyline points="8 6 2 12 8 18"></polyline>
+                </svg>
+              </div>
+              <div>
+                <h4>Complete Web Development Course</h4>
+                <p>Udemy</p>
+              </div>
+            </div>
+
+            <div class="cert-card glass-card reveal reveal-delay-1">
+              <div class="cert-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 2L2 7l10 5 10-5-10-5z"></path>
+                  <path d="M2 17l10 5 10-5"></path>
+                  <path d="M2 12l10 5 10-5"></path>
+                </svg>
+              </div>
+              <div>
+                <h4>Python Complete Course for Beginners</h4>
+                <p>Udemy</p>
+              </div>
+            </div>
+
+            <div class="cert-card glass-card reveal">
+              <div class="cert-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon>
+                </svg>
+              </div>
+              <div>
+                <h4>AI Tools Workshop</h4>
+                <p>be10x</p>
+              </div>
+            </div>
+
+            <div class="cert-card glass-card reveal reveal-delay-1">
+              <div class="cert-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6"></path>
+                  <path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18"></path>
+                  <path d="M4 22h16"></path>
+                  <path d="M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22"></path>
+                  <path d="M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22"></path>
+                  <path d="M18 2H6v7a6 6 0 0 0 12 0V2Z"></path>
+                </svg>
+              </div>
+              <div>
+                <h4>HSIT QUEST Competition</h4>
+                <p>Participant</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= CONTACT ================= -->
+    <section class="section-band band-void contact-section" id="contact">
+      <div class="container contact-grid">
+        <!-- Left: Glassmorphic Message Form -->
+        <div class="glass-card contact-form-card reveal">
+          <h2 class="contact-form-title gradient-text">Send a Message</h2>
+          <p class="contact-form-subtitle">
+            Have an opportunity, project discussion, or just want to connect? Drop me a message &mdash; I&rsquo;ll get back to you soon!
+          </p>
+
+          <form id="contactForm" class="contact-form" novalidate>
+            <div class="form-group">
+              <label for="senderName" class="sr-only">Full Name</label>
+              <input type="text" id="senderName" name="name" placeholder="Full Name" required />
+            </div>
+            <div class="form-group">
+              <label for="senderEmail" class="sr-only">Email Address</label>
+              <input type="email" id="senderEmail" name="email" placeholder="Email Address" required />
+            </div>
+            <div class="form-group">
+              <label for="senderMessage" class="sr-only">Your Message</label>
+              <textarea id="senderMessage" name="message" rows="5" placeholder="Your Message" required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary btn-full">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="22" y1="2" x2="11" y2="13"></line>
+                <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+              </svg>
+              <span>Send Message</span>
+            </button>
+          </form>
+        </div>
+
+        <!-- Right: Direct Contact Info & CTA -->
+        <div class="contact-info reveal reveal-delay-1">
+          <h2 class="contact-info-title">Get in <span class="gradient-text">Touch</span></h2>
+
+          <ul class="contact-list">
+            <li class="contact-item">
+              <span class="contact-item-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="2" y="4" width="20" height="16" rx="2"></rect>
+                  <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+                </svg>
+              </span>
+              <div class="contact-item-body">
+                <span class="contact-label">Email</span>
+                <div class="contact-value-row">
+                  <a href="mailto:supreeta04mathad@gmail.com">supreeta04mathad@gmail.com</a>
+                  <button type="button" class="copy-btn" data-copy="supreeta04mathad@gmail.com" aria-label="Copy email address" title="Copy email">
+                    <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                      <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
+                      <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+                    </svg>
+                  </button>
+                </div>
+              </div>
+            </li>
+
+            <li class="contact-item">
+              <span class="contact-item-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor">
+                  <path d="M19 3A2 2 0 0 1 21 5v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z" />
+                </svg>
+              </span>
+              <div class="contact-item-body">
+                <span class="contact-label">LinkedIn</span>
+                <a href="https://www.linkedin.com/in/supreeta-mathad-9939a730b/" target="_blank" rel="noopener noreferrer">linkedin.com/in/supreeta-mathad-9939a730b</a>
+              </div>
+            </li>
+
+            <li class="contact-item">
+              <span class="contact-item-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor">
+                  <path d="M12 .5C5.65.5.5 5.65.5 12c0 5.09 3.29 9.4 7.86 10.92.58.1.79-.25.79-.56 0-.28-.01-1.02-.02-2-3.2.7-3.88-1.54-3.88-1.54-.52-1.33-1.28-1.68-1.28-1.68-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.03 1.76 2.69 1.25 3.35.96.1-.74.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.29 1.18-3.09-.12-.29-.51-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.16-1.18 3.16-1.18.63 1.59.24 2.76.12 3.05.74.8 1.18 1.83 1.18 3.09 0 4.42-2.69 5.39-5.25 5.68.41.36.78 1.06.78 2.13 0 1.54-.01 2.78-.01 3.16 0 .31.21.67.8.56A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z" />
+                </svg>
+              </span>
+              <div class="contact-item-body">
+                <span class="contact-label">GitHub</span>
+                <a href="https://github.com/supreeta104" target="_blank" rel="noopener noreferrer">github.com/supreeta104</a>
+              </div>
+            </li>
+
+            <li class="contact-item">
+              <span class="contact-item-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                  <circle cx="12" cy="10" r="3"></circle>
+                </svg>
+              </span>
+              <div class="contact-item-body">
+                <span class="contact-label">Location</span>
+                <span class="contact-text">Bengaluru, Karnataka</span>
+              </div>
+            </li>
+          </ul>
+
+          <div class="contact-cta">
+            <h3>Let&rsquo;s Build Together</h3>
+            <p>
+              Whether you&rsquo;re hiring for a <strong>Java Full Stack Developer</strong> or <strong>Software Developer</strong> role, looking to collaborate on a web application, or just want to say hello &mdash; I&rsquo;m always open to meaningful conversations and new opportunities.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="footer">
+    <div class="container footer-container">
+      <div class="footer-brand">
+        <a href="#home" class="footer-logo">
+          <span class="bracket">&lt;</span>Supreeta Mathad<span class="bracket">/&gt;</span>
+        </a>
+        <p>Java Full Stack Developer | Software Developer</p>
+      </div>
+
+      <div class="footer-socials" aria-label="Footer social links">
+        <a href="https://github.com/supreeta104" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true">
+            <path d="M12 .5C5.65.5.5 5.65.5 12c0 5.09 3.29 9.4 7.86 10.92.58.1.79-.25.79-.56 0-.28-.01-1.02-.02-2-3.2.7-3.88-1.54-3.88-1.54-.52-1.33-1.28-1.68-1.28-1.68-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.03 1.76 2.69 1.25 3.35.96.1-.74.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.29 1.18-3.09-.12-.29-.51-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.16-1.18 3.16-1.18.63 1.59.24 2.76.12 3.05.74.8 1.18 1.83 1.18 3.09 0 4.42-2.69 5.39-5.25 5.68.41.36.78 1.06.78 2.13 0 1.54-.01 2.78-.01 3.16 0 .31.21.67.8.56A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z" />
+          </svg>
+        </a>
+        <a href="https://www.linkedin.com/in/supreeta-mathad-9939a730b/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true">
+            <path d="M19 3A2 2 0 0 1 21 5v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z" />
+          </svg>
+        </a>
+        <a href="mailto:supreeta04mathad@gmail.com" aria-label="Email">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <rect x="2" y="4" width="20" height="16" rx="2"></rect>
+            <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+          </svg>
+        </a>
+      </div>
+
+      <p class="footer-copy">&copy; 2026 Supreeta Mathad. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- ================= BACK TO TOP ================= -->
+  <button type="button" class="back-to-top" id="backToTop" aria-label="Back to top" title="Back to top">
+    <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <polyline points="18 15 12 9 6 15"></polyline>
+    </svg>
+  </button>
+
+  <!-- ================= RESUME MODAL (PRINT / SAVE AS PDF) ================= -->
+  <div class="modal-overlay" id="resumeModal" role="dialog" aria-modal="true" aria-labelledby="resumeModalTitle" hidden>
+    <div class="modal-panel">
+      <div class="modal-header no-print">
+        <h3 id="resumeModalTitle">Resume &mdash; Supreeta Mathad</h3>
+        <div class="modal-actions">
+          <button type="button" class="btn btn-primary btn-sm" id="printResumeBtn">
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+              <polyline points="7 10 12 15 17 10"></polyline>
+              <line x1="12" y1="15" x2="12" y2="3"></line>
+            </svg>
+            <span>Save / Print PDF</span>
+          </button>
+          <button type="button" class="modal-close" id="closeResumeBtn" aria-label="Close resume preview">&times;</button>
+        </div>
+      </div>
+
+      <div class="resume-sheet" id="resumeSheet">
+        <div class="rs-header">
+          <h1>SUPREETA MATHAD</h1>
+          <p class="rs-contact">
+            Bengaluru, Karnataka &nbsp;|&nbsp; 8123039625 &nbsp;|&nbsp; supreeta04mathad@gmail.com
+          </p>
+          <p class="rs-links">
+            linkedin.com/in/supreeta-mathad-9939a730b &nbsp;|&nbsp; github.com/supreeta104
+          </p>
+        </div>
+
+        <section class="rs-section">
+          <h2>PROFILE</h2>
+          <p>
+            I am a Computer Science Engineering graduate with a strong foundation in Java Full Stack Development. I have hands-on knowledge of Core Java, JDBC, Servlets, JSP, Spring Boot, Hibernate, SQL, HTML, CSS and JavaScript. I am looking for an opportunity to begin my career as a Software Developer, contribute to real-world projects and continuously improve my skills.
+          </p>
+        </section>
+
+        <section class="rs-section">
+          <h2>EDUCATION</h2>
+          <div class="rs-row">
+            <strong>BE in Computer Science Engineering</strong>
+            <span>2022 &ndash; 2026</span>
+          </div>
+          <p>Hirasugar Institute of Technology, Nidasoshi &nbsp;|&nbsp; CGPA: 8.3 / 10</p>
+        </section>
+
+        <section class="rs-section">
+          <h2>TECHNICAL SKILLS</h2>
+          <p><strong>Programming:</strong> Java, Python (Basics), OOP</p>
+          <p><strong>Backend:</strong> Core Java, JDBC, Servlets, JSP, Spring Boot, Hibernate</p>
+          <p><strong>Frontend:</strong> HTML, CSS, JavaScript</p>
+          <p><strong>Database &amp; Tools:</strong> SQL, GitHub, Eclipse, VS Code</p>
+        </section>
+
+        <section class="rs-section">
+          <h2>EXPERIENCE</h2>
+          <div class="rs-row">
+            <strong>Software Developer Intern &mdash; TAP Academy, Bengaluru</strong>
+            <span>Jan 2026 &ndash; May 2026</span>
+          </div>
+          <p>
+            Completed training in Java Full Stack Development with practical work in Java, SQL, HTML, CSS, and backend development, applying Object-Oriented Programming principles to build web applications.
+          </p>
+        </section>
+
+        <section class="rs-section">
+          <h2>PROJECTS</h2>
+          <div class="rs-project">
+            <strong>Smart Land and Flat Management System</strong>
+            <span class="rs-tech">Java, Jakarta EE, Servlets, JSP, JDBC</span>
+            <ul>
+              <li>Builder, Agent and Customer dashboards.</li>
+              <li>Property searching by city, budget, type and BHK.</li>
+              <li>Booking, payment schedules and inquiry management.</li>
+            </ul>
+          </div>
+          <div class="rs-project">
+            <strong>AI-Based Placement Preparation</strong>
+            <span class="rs-tech">Python, HTML, CSS, JavaScript</span>
+            <ul>
+              <li>Aptitude, technical and HR preparation.</li>
+              <li>Resume analysis and skill recommendations.</li>
+              <li>Mock tests and company-based preparation.</li>
+            </ul>
+          </div>
+          <div class="rs-project">
+            <strong>Park Ticketing System</strong>
+            <span class="rs-tech">Java, Spring Boot, Hibernate, HTML, CSS, JavaScript</span>
+            <ul>
+              <li>Visitor booking and payment management.</li>
+              <li>Visitor management.</li>
+            </ul>
+          </div>
+        </section>
+
+        <section class="rs-section">
+          <h2>CERTIFICATIONS</h2>
+          <ul class="rs-certs">
+            <li>Java Full Stack Development Training Certificate &ndash; TAP Academy</li>
+            <li>Database Management System &ndash; Infosys Springboard</li>
+            <li>Complete Web Development Course &ndash; Udemy</li>
+            <li>Python Complete Course for Beginners &ndash; Udemy</li>
+            <li>AI Tools Workshop &ndash; be10x</li>
+            <li>Participated in HSIT QUEST competition</li>
+          </ul>
+        </section>
+      </div>
+    </div>
+  </div>
+
+  <!-- ================= TOAST NOTIFICATION ================= -->
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
